@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    padding: 0;                                 
+    box-sizing: border-box;            /*body */
+    display: flex;                 /* flex to make side by side*/
+    justify-content: center;
+    margin-top: 40px;
+    overflow-x: hidden;
+    
+}
+
+.cal{
+    display: grid;                             /*To make like rows and columns */
+    grid-template-columns: repeat(4,1fr);
+    gap: 8px;
+    text-align: center;
+    padding: 15px;
+    height: auto;
+    width: 200px;
+    border: 3px solid red;
+    background-color: black;
+    border-radius: 15px;
+    margin-top: 10px;
+   
+
+}
+
+button{
+    height: 50px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    
+}
+
+button:hover{
+    background-color:  aqua;
+   
+}
+
+button:active{
+ background-color: blue;
+}
+
+input{
+    height: 40px;
+    font-size: 20px;
+    padding: 5px 10px;
+    overflow: hidden;
+}
+#display{
+    height: 50px;
+    text-align: right;
+    grid-column: span 4;                    /* span Dividing into 4 columns */
+   
+}
